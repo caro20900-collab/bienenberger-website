@@ -139,3 +139,7 @@ form.anfrage input:focus,form.anfrage textarea:focus{outline:3px solid var(--gel
 @media(max-width:600px){.hero .btn-row .btn,.bestellbox .btn-row .btn,.b2b-cta .btn{width:100%;justify-content:center}.bestellbox{padding:20px}}
 .b2b-bar a.btn{color:var(--braun)}
 #firmenhonig{scroll-margin-top:90px}
+.mehr-angebote .card{text-decoration:none;color:inherit}
+.mehr-angebote .card:hover{box-shadow:0 2px 0 var(--orange)}
+.mehr-angebote .mehr{margin-top:auto;font-weight:700;text-decoration:underline}
+.bestellbox .btn-row + h3{margin-top:28px}
