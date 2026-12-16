@@ -180,3 +180,6 @@ figure.bild{margin:24px 0 0}figure.bild figcaption{font-size:.9rem;margin-top:8p
 
 .ki-hinweis{display:block;font-size:.8rem;color:var(--braun-hell);margin-top:2px}.ki-hinweis.karte{margin:6px 16px 0}
 figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
+
+.video-self{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:var(--braun)}
+@media(max-width:900px){.video-self{margin:0 auto}}
