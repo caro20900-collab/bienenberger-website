@@ -183,3 +183,16 @@ figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
 
 .video-self{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:9/16;border-radius:var(--radius);background:var(--braun)}
 @media(max-width:900px){.video-self{margin:0 auto}}
+
+/* Paketvergleich Bienenpatenschaft */
+.paket .fuer{font-style:italic;margin:0}
+.paket .preis{margin:.3em 0}.paket .preis strong{font-size:1.7rem;font-family:var(--font-head)}
+.paket .diff{background:#FFE9A8;border-radius:12px;padding:10px 14px;margin:.2em 0 .6em}
+.paket .liste-titel{font-weight:700;margin:.2em 0 0}
+.vergleich-wrap{background:var(--weiss);border-radius:var(--radius);overflow:hidden}
+.vergleich{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem}
+.vergleich th,.vergleich td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--creme-dunkel);vertical-align:top;overflow-wrap:anywhere;hyphens:auto}
+.vergleich thead th{background:var(--creme-dunkel);font-family:var(--font-head)}
+.vergleich th:first-child,.vergleich td:first-child{width:34%;font-weight:600}
+.vergleich tbody tr:first-child td{font-weight:700}
+@media(max-width:600px){.vergleich{font-size:.8rem}.vergleich th,.vergleich td{padding:8px 6px}.vergleich th:first-child,.vergleich td:first-child{width:31%}}
