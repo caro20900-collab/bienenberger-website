@@ -204,5 +204,5 @@ figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
 .rg-tab tbody tr:last-child th,.rg-tab tbody tr:last-child td{border-bottom:0}
 .artikel h3{margin-top:1.3em}
 .artikel .hinweis p:last-child{margin-bottom:0}
-.quellen{font-size:.92rem;color:var(--braun-hell)}
+figure.bild.hoch img{aspect-ratio:4/5;object-position:50% 0;max-width:520px}.quellen{font-size:.92rem;color:var(--braun-hell)}
 @media(max-width:600px){.rg-tab{font-size:.92rem}.rg-tab th,.rg-tab td{padding:10px;min-width:0;hyphens:auto}}
