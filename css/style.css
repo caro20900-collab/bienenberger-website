@@ -130,7 +130,7 @@ form.anfrage input:focus,form.anfrage textarea:focus{outline:3px solid var(--gel
 .artikel{max-width:760px}
 .artikel h2{margin-top:1.6em}
 .artikel-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
-@media(max-width:900px){.artikel-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.artikel-grid{grid-template-columns:minmax(0,1fr)}}
 .meta{font-size:.95rem;color:var(--braun-hell)}
 .hero-b2b{font-size:1rem;margin-top:16px;opacity:.95}
 .hero-b2b a{color:#fff;text-decoration-color:var(--gelb);font-weight:700}
@@ -206,3 +206,4 @@ figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
 .artikel .hinweis p:last-child{margin-bottom:0}
 figure.bild.hoch img{aspect-ratio:4/5;object-position:50% 0;max-width:520px}.quellen{font-size:.92rem;color:var(--braun-hell)}
 @media(max-width:600px){.rg-tab{font-size:.92rem}.rg-tab th,.rg-tab td{padding:10px;min-width:0;hyphens:auto}}
+@media(max-width:600px){.artikel-grid .preise th,.artikel-grid .preise td{padding:10px 8px;font-size:.88rem;overflow-wrap:break-word}.artikel-grid .preise td:last-child{white-space:normal}}
