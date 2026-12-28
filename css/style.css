@@ -130,7 +130,7 @@ form.anfrage input:focus,form.anfrage textarea:focus{outline:3px solid var(--gel
 .artikel{max-width:760px}
 .artikel h2{margin-top:1.6em}
 .artikel-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:48px;align-items:start}
-@media(max-width:900px){.artikel-grid{grid-template-columns:1fr}}
+@media(max-width:900px){.artikel-grid{grid-template-columns:minmax(0,1fr)}}
 .meta{font-size:.95rem;color:var(--braun-hell)}
 .hero-b2b{font-size:1rem;margin-top:16px;opacity:.95}
 .hero-b2b a{color:#fff;text-decoration-color:var(--gelb);font-weight:700}
@@ -196,3 +196,14 @@ figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
 .vergleich th:first-child,.vergleich td:first-child{width:34%;font-weight:600}
 .vergleich tbody tr:first-child td{font-weight:700}
 @media(max-width:600px){.vergleich{font-size:.8rem}.vergleich th,.vergleich td{padding:8px 6px}.vergleich th:first-child,.vergleich td:first-child{width:31%}}
+/* Ratgeber: Tabellen und Quellen */
+.tabelle{overflow-x:auto;margin:1em 0 1.4em;border-radius:var(--radius);background:var(--weiss)}
+.rg-tab{width:100%;border-collapse:collapse;font-size:1rem;line-height:1.45}
+.rg-tab th,.rg-tab td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--creme-dunkel);font-weight:400}
+.rg-tab th{font-weight:700!important}.rg-tab thead th{background:var(--creme-dunkel);font-family:var(--font-head)}
+.rg-tab tbody tr:last-child th,.rg-tab tbody tr:last-child td{border-bottom:0}
+.artikel h3{margin-top:1.3em}
+.artikel .hinweis p:last-child{margin-bottom:0}
+figure.bild.hoch img{aspect-ratio:4/5;object-position:50% 0;max-width:520px}.quellen{font-size:.92rem;color:var(--braun-hell)}
+@media(max-width:600px){.rg-tab{font-size:.92rem}.rg-tab th,.rg-tab td{padding:10px;min-width:0;hyphens:auto}}
+@media(max-width:600px){.artikel-grid .preise th,.artikel-grid .preise td{padding:10px 8px;font-size:.88rem;overflow-wrap:break-word}.artikel-grid .preise td:last-child{white-space:normal}}
