@@ -207,3 +207,5 @@ figure.bild img{aspect-ratio:3/2;object-fit:cover;width:100%;height:auto}
 figure.bild.hoch img{aspect-ratio:4/5;object-position:50% 0;max-width:520px}.quellen{font-size:.92rem;color:var(--braun-hell)}
 @media(max-width:600px){.rg-tab{font-size:.92rem}.rg-tab th,.rg-tab td{padding:10px;min-width:0;hyphens:auto}}
 @media(max-width:600px){.artikel-grid .preise th,.artikel-grid .preise td{padding:10px 8px;font-size:.88rem;overflow-wrap:break-word}.artikel-grid .preise td:last-child{white-space:normal}}
+
+.mehr-artikel{background:var(--weiss);border-radius:var(--radius);margin:14px 0;padding:0 20px}.mehr-artikel summary{cursor:pointer;font-weight:800;padding:16px 0}.mehr-artikel ul{margin:0;padding:0 0 16px 20px}.mehr-artikel li{margin:.5em 0}
